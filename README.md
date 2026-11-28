@@ -74,3 +74,8 @@
   <a href="https://www.instagram.com/cleibertheseven/">Instagram</a> ·
   <a href="https://github.com/devcleiber?tab=repositories">Repositories</a>
 </p>
+<p align="center">
+  <img src="profile/space-landscape.png"
+       width="100%"
+       alt="Pixel art black hole cosmic landscape"/>
+</p>
