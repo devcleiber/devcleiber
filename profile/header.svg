@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09090b"/><stop offset="1" stop-color="#27272a"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#be123c"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+</defs>
+<rect width="1000" height="180" rx="18" fill="url(#bg)"/>
+<rect x="0" y="0" width="9" height="180" rx="4" fill="url(#red)"/>
+<circle cx="900" cy="20" r="130" fill="#be123c" opacity=".12"/>
+<circle cx="960" cy="150" r="90" fill="#fb7185" opacity=".08"/>
+<text x="58" y="76" fill="#fafafa" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="2">CLEIBER DORNELES</text>
+<text x="60" y="116" fill="#fb7185" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="3">JAVA BACK-END DEVELOPER</text>
+<text x="60" y="148" fill="#a1a1aa" font-family="Arial, Helvetica, sans-serif" font-size="14">Learning by building. Focused on clean code and solid foundations.</text>
+<path d="M820 72h95M867 24v96" stroke="#fb7185" stroke-width="2" opacity=".65"/>
+<circle cx="867" cy="72" r="27" fill="none" stroke="#fb7185" stroke-width="2" opacity=".8"/>
+<text x="867" y="80" fill="#fafafa" font-family="monospace" font-size="22" text-anchor="middle">&lt;/&gt;</text>
+
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="125" viewBox="0 0 1000 125">
+
+<rect width="1000" height="125" rx="12" fill="#18181f" stroke="#3f3f46"/>
+<text x="28" y="35" fill="#fb7185" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">CURRENT FOCUS</text>
+<text x="28" y="65" fill="#f4f4f5" font-family="Arial, Helvetica, sans-serif" font-size="15">• Java Core and Object-Oriented Programming</text>
+<text x="28" y="90" fill="#f4f4f5" font-family="Arial, Helvetica, sans-serif" font-size="15">• SQL and MySQL · Docker fundamentals · REST APIs</text>
+<text x="540" y="65" fill="#f4f4f5" font-family="Arial, Helvetica, sans-serif" font-size="15">• Spring Boot (next learning step)</text>
+<text x="540" y="90" fill="#f4f4f5" font-family="Arial, Helvetica, sans-serif" font-size="15">• Back-end engineering practices</text>
+
+</svg>

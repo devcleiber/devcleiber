@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+
+<rect width="1000" height="180" rx="14" fill="#18181f" stroke="#52525b"/>
+<rect width="7" height="180" rx="3" fill="#fb7185"/>
+<text x="32" y="48" fill="#fb7185" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2">JAVA PROJECT</text>
+<text x="32" y="88" fill="#fafafa" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">StockFlow</text>
+<text x="32" y="119" fill="#d4d4d8" font-family="Arial, Helvetica, sans-serif" font-size="16">Inventory management system built with Java.</text>
+<text x="32" y="148" fill="#a1a1aa" font-family="Arial, Helvetica, sans-serif" font-size="14">Ongoing portfolio project · Clean, readable and organized code</text>
+<rect x="820" y="55" width="125" height="42" rx="8" fill="#3f3f46"/>
+<text x="882" y="82" fill="#fafafa" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle">VIEW REPO →</text>
+
+</svg>

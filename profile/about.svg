@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="145" viewBox="0 0 1000 145">
+
+<rect width="1000" height="145" rx="12" fill="#18181f" stroke="#3f3f46"/>
+<rect x="0" y="0" width="5" height="145" rx="2" fill="#fb7185"/>
+<text x="30" y="38" fill="#f4f4f5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Hello! I'm Cleiber.</text>
+<text x="30" y="68" fill="#d4d4d8" font-family="Arial, Helvetica, sans-serif" font-size="15">I'm an aspiring software developer focused on Java back-end development.</text>
+<text x="30" y="94" fill="#d4d4d8" font-family="Arial, Helvetica, sans-serif" font-size="15">I'm building my foundations in programming, SQL, Git and software design</text>
+<text x="30" y="120" fill="#d4d4d8" font-family="Arial, Helvetica, sans-serif" font-size="15">through consistent study and hands-on projects.</text>
+
+</svg>
